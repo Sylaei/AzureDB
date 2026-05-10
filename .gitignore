@@ -1,0 +1,16 @@
+# PowerShell / editor noise
+*.user
+*.suo
+*.tmp
+*.bak
+*.log
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# OS files
+Thumbs.db
+Desktop.ini
